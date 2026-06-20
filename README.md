@@ -5,7 +5,7 @@ A quick, honest pre-purchase check. You enter what you're buying, the price, you
 Built as a focused product case study: a single sharp feature with real scope cuts (see below), not a full app.
 
 ## Live demo
-[add your Vercel URL here once deployed]
+https://should-i-buy-this-one.vercel.app/
 
 ## Why "Wait" and not just Buy/Skip
 A binary yes/no collapses two very different situations: "this is a bad idea" vs. "this is fine, just not this week." Splitting those out is the one real product decision in this project — see PRD section below.
